@@ -3,19 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FA Remodeladora</title>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/Public/css/style.css">
+    <title>FA Remodeladora | Transformamos tus espacios</title>
+    <meta name="description" content="FA Remodeladora - Especialistas en remodelación de interiores en Medellín. Cocinas, baños, carpintería y acabados de lujo.">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <header>
+    <!-- NAVEGACIÓN -->
+    <header id="header">
         <nav class="navbar">
             <div class="logo">
-                <img src="/Public/assets/img/Logo_Azul.png" alt="FA Logo">
+                <img src="assets/img/Logo_Azul.png" alt="FA Remodeladora">
             </div>
-            <ul class="nav-links">
+            <button class="hamburger" id="hamburger" aria-label="Menú">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
                 <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
                 <li><a href="#servicios">Servicios</a></li>
                 <li><a href="#proyectos">Proyectos</a></li>
                 <li><a href="#contacto" class="btn-contacto">Contacto</a></li>
@@ -23,102 +29,291 @@
         </nav>
     </header>
 
+    <!-- HERO -->
     <section id="inicio" class="hero">
         <div class="hero-content">
-            <h1>FA Remodeladora</h1>
-            <p>Transformamos espacios, creamos valor</p>
-            <a href="#contacto" class="btn-main">Pide tu presupuesto</a>
+            <span class="hero-tag">Remodelación de interiores · Medellín</span>
+            <h1>Transformamos <br><span class="accent">tus espacios</span></h1>
+            <p>Desde obra gris hasta acabados de lujo.<br>Hacemos realidad el hogar que siempre soñaste.</p>
+            <div class="hero-btns">
+                <a href="#contacto" class="btn-main">Solicitar cotización</a>
+                <a href="#proyectos" class="btn-outline">Ver proyectos</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <div class="scroll-line"></div>
+            <span>Desplázate</span>
         </div>
     </section>
 
-    <section id="servicios" class="container">
-        <h2 class="section-title">Nuestros Servicios</h2>
-        <div class="services-grid">
-            <div class="service-card">
-                <h3>Instalación de Pisos</h3>
-                <p>Acabados de alta calidad en madera, cerámica y porcelanato.</p>
+    <!-- ESTADÍSTICAS -->
+    <section class="stats-bar">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <span class="stat-number">50<span class="accent">+</span></span>
+                <span class="stat-label">Proyectos completados</span>
             </div>
-            <div class="service-card">
-                <h3>Obra Blanca</h3>
-                <p>Pintura, estuco y acabados finales para que tu hogar brille.</p>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-number">100<span class="accent">%</span></span>
+                <span class="stat-label">Clientes satisfechos</span>
             </div>
-            <div class="service-card">
-                <h3>Baños y Cocinas</h3>
-                <p>Remodelación integral con diseños modernos y funcionales.</p>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-number">5<span class="accent">+</span></span>
+                <span class="stat-label">Años de experiencia</span>
             </div>
-            <div class="service-card">
-                <h3>Puertas y Carpintería</h3>
-                <p>Fabricación e instalación de puertas y muebles a medida.</p>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-number">2</span>
+                <span class="stat-label">Fundadores apasionados</span>
             </div>
         </div>
     </section>
 
-    <section id="proyectos" class="bg-light">
+    <!-- NOSOTROS -->
+    <section id="nosotros" class="nosotros">
+        <div class="container nosotros-grid">
+            <div class="nosotros-img-wrap">
+                <img src="assets/img/remodel1.jpg" alt="Trabajo FA Remodeladora" class="nosotros-img">
+                <div class="nosotros-badge">
+                    <span class="badge-letters">FA</span>
+                    <small>Felipe &amp; Alejandro</small>
+                </div>
+            </div>
+            <div class="nosotros-text fade-in">
+                <span class="section-tag">¿Quiénes somos?</span>
+                <h2>Una empresa <span class="accent">nacida del compromiso</span></h2>
+                <p>FA Remodeladora nació de la visión de <strong>Felipe y Alejandro</strong>, dos socios que decidieron llevar la remodelación a otro nivel. Las letras <strong>FA</strong> son un tributo a sus nombres, un símbolo del compromiso que ponen en cada proyecto.</p>
+                <p>Trabajamos desde <strong>obra gris hasta acabados de lujo</strong>, adaptándonos al presupuesto y al estilo de cada cliente. Cada espacio que tocamos lo entregamos como si fuera nuestro propio hogar.</p>
+                <a href="#contacto" class="btn-main">Hablemos de tu proyecto</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="servicios bg-light">
         <div class="container">
-            <h2 class="section-title">Proyectos Destacados</h2>
-            
+            <div class="section-header">
+                <span class="section-tag">Lo que ofrecemos</span>
+                <h2 class="section-title">Nuestros <span class="accent">Servicios</span></h2>
+                <p class="section-subtitle">Soluciones completas de remodelación para todo tipo de espacio y presupuesto.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                    </div>
+                    <h3>Obra Gris</h3>
+                    <p>Construcción de estructuras, paredes, columnas y bases para proyectos desde cero.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg>
+                    </div>
+                    <h3>Baños y Cocinas</h3>
+                    <p>Remodelación integral con diseños modernos, funcionales y acabados de primera.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+                    </div>
+                    <h3>Pisos y Revestimientos</h3>
+                    <p>Instalación de porcelanato, madera laminada y cerámica con acabado perfecto.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 3h14M5 21h14M5 3v18M19 3v18M9 8h6M9 12h6M9 16h6"/></svg>
+                    </div>
+                    <h3>Carpintería a Medida</h3>
+                    <p>Closets, cocinas, puertas y muebles fabricados con materiales de primera calidad.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M2 12h3M19 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"/></svg>
+                    </div>
+                    <h3>Obra Blanca</h3>
+                    <p>Pintura, estuco y acabados finales que transforman completamente cualquier espacio.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 20h20M4 20V8l8-6 8 6v12"/><path d="M10 20v-6h4v6"/></svg>
+                    </div>
+                    <h3>Diseño y Asesoría</h3>
+                    <p>Te acompañamos desde la idea hasta la entrega con asesoría personalizada y gratuita.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="proyectos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Nuestro portafolio</span>
+                <h2 class="section-title">Proyectos <span class="accent">Destacados</span></h2>
+                <p class="section-subtitle">Cada proyecto es único. Aquí algunos de nuestros trabajos más recientes en Medellín.</p>
+            </div>
             <div class="slider-wrapper">
-                <button class="prev-btn">❮</button>
-                
+                <button class="prev-btn" aria-label="Anterior">&#8249;</button>
                 <div class="projects-slider">
                     <div class="projects-track">
                         <div class="project-card">
-                            <img src="/Public/assets/img/remodel1.jpg" alt="Cocina">
+                            <div class="project-img-wrap">
+                                <img src="assets/img/remodel1.jpg" alt="Cocina Moderna con Isla">
+                            </div>
                             <div class="project-info">
-                                <h3>Cocina Moderna</h3>
-                                <p>Remodelación total con acabados en mármol.</p>
+                                <span class="project-tag">Cocina</span>
+                                <h3>Cocina Moderna con Isla</h3>
+                                <p>Gabinetes en madera natural y encimera en cuarzo blanco.</p>
                             </div>
                         </div>
                         <div class="project-card">
-                            <img src="/Public/assets/img/remodel1.jpg" alt="Baño">
+                            <div class="project-img-wrap">
+                                <img src="assets/img/remodel2Negro.jpg" alt="Baño Minimalista">
+                            </div>
                             <div class="project-info">
+                                <span class="project-tag">Baño</span>
                                 <h3>Baño Minimalista</h3>
-                                <p>Grifería de lujo e iluminación LED.</p>
+                                <p>Grifería negra mate, ducha en vidrio y porcelanato de gran formato.</p>
                             </div>
                         </div>
                         <div class="project-card">
-                            <img src="/Public/assets/img/remodel1.jpg" alt="Sala">
+                            <div class="project-img-wrap">
+                                <img src="assets/img/remodel1.jpg" alt="Closet a Medida">
+                            </div>
                             <div class="project-info">
-                                <h3>Sala de Estar</h3>
-                                <p>Pisos laminados y pintura de alta gama.</p>
+                                <span class="project-tag">Carpintería</span>
+                                <h3>Closet a Medida</h3>
+                                <p>Diseño personalizado con madera laminada y sistema deslizante.</p>
                             </div>
                         </div>
                         <div class="project-card">
-                            <img src="/Public/assets/img/remodel1.jpg" alt="Sala">
+                            <div class="project-img-wrap">
+                                <img src="assets/img/remodel2Negro.jpg" alt="Habitación Principal">
+                            </div>
                             <div class="project-info">
-                                <h3>Sala de Estar</h3>
-                                <p>Pisos laminados y pintura de alta gama.</p>
+                                <span class="project-tag">Habitación</span>
+                                <h3>Habitación Principal</h3>
+                                <p>Acabados en tono madera cálida con pisos en porcelanato beige.</p>
                             </div>
                         </div>
                         <div class="project-card">
-                            <img src="/Public/assets/img/remodel1.jpg" alt="Sala">
-                            <div class="project-info">
-                                <h3>Sala de Estar</h3>
-                                <p>Pisos laminados y pintura de alta gama.</p>
+                            <div class="project-img-wrap">
+                                <img src="assets/img/remodel1.jpg" alt="Sala de Estar">
                             </div>
-                        </div>
-                        <div class="project-card">
-                            <img src="/Public/assets/img/remodel1.jpg" alt="Sala">
                             <div class="project-info">
-                                <h3>Sala de Estar</h3>
-                                <p>Pisos laminados y pintura de alta gama.</p>
+                                <span class="project-tag">Sala</span>
+                                <h3>Sala Contemporánea</h3>
+                                <p>Pisos laminados, pintura de alta gama y detalles en madera.</p>
                             </div>
                         </div>
                     </div>
                 </div>
-
-                <button class="next-btn">❯</button>
+                <button class="next-btn" aria-label="Siguiente">&#8250;</button>
             </div>
+            <div class="slider-dots" id="slider-dots"></div>
         </div>
     </section>
 
-    <footer id="contacto">
+    <!-- CONTACTO -->
+    <section id="contacto" class="contacto">
+        <div class="container contacto-grid">
+            <div class="contacto-text fade-in">
+                <span class="section-tag light">¿Listo para empezar?</span>
+                <h2>Cuéntanos sobre <span class="accent">tu proyecto</span></h2>
+                <p>Estamos en Medellín y listos para transformar tu espacio. Escríbenos por WhatsApp o llena el formulario y te contactamos pronto.</p>
+                <div class="contacto-info">
+                    <div class="info-item">
+                        <span class="info-icon">📍</span>
+                        <span>Medellín, Colombia</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">📱</span>
+                        <!-- CAMBIA ESTE NÚMERO POR EL REAL -->
+                        <span>+57 300 000 0000</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">📧</span>
+                        <!-- CAMBIA ESTE CORREO POR EL REAL -->
+                        <span>faremodeladora@gmail.com</span>
+                    </div>
+                </div>
+                <!-- CAMBIA EL NÚMERO EN EL LINK DE WHATSAPP: wa.me/57XXXXXXXXXX -->
+                <a href="https://wa.me/573000000000?text=Hola!%20Quiero%20una%20cotizaci%C3%B3n%20para%20remodelar%20mi%20espacio." target="_blank" class="btn-whatsapp">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    Escríbenos por WhatsApp
+                </a>
+            </div>
+            <form class="contacto-form fade-in" id="contact-form">
+                <h3>Solicitar cotización</h3>
+                <div class="form-group">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" placeholder="Tu nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="telefono">WhatsApp</label>
+                    <input type="tel" id="telefono" placeholder="+57 300 000 0000">
+                </div>
+                <div class="form-group">
+                    <label for="servicio">Tipo de proyecto</label>
+                    <select id="servicio">
+                        <option value="" disabled selected>Selecciona un servicio</option>
+                        <option>Cocina</option>
+                        <option>Baño</option>
+                        <option>Habitación</option>
+                        <option>Carpintería / Closets</option>
+                        <option>Obra gris</option>
+                        <option>Pisos y revestimientos</option>
+                        <option>Proyecto completo</option>
+                        <option>Otro</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="mensaje">Cuéntanos tu proyecto</label>
+                    <textarea id="mensaje" placeholder="¿Qué espacio quieres remodelar? ¿Tienes algún estilo en mente?" rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn-main btn-full">Enviar solicitud</button>
+                <p class="form-note">Te respondemos en menos de 24 horas.</p>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
         <div class="container footer-content">
-            <p>&copy; 2024 FA Remodeladora. Medellín, Colombia.</p>
-            <p>WhatsApp: +57 300 000 0000</p>
+            <div class="footer-brand">
+                <img src="assets/img/Logo_P.png" alt="FA Remodeladora" height="55">
+                <p>Transformamos espacios,<br>creamos valor.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navegación</h4>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contacto</h4>
+                <p>📍 Medellín, Colombia</p>
+                <p>📱 +57 300 000 0000</p>
+                <p>📧 faremodeladora@gmail.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 FA Remodeladora · Todos los derechos reservados.</p>
         </div>
     </footer>
 
-    <script src="/Public/js/index.js"></script>
+    <!-- BOTÓN FLOTANTE WHATSAPP -->
+    <!-- CAMBIA EL NÚMERO: wa.me/57XXXXXXXXXX -->
+    <a href="https://wa.me/573000000000?text=Hola!%20Quiero%20una%20cotizaci%C3%B3n." target="_blank" class="whatsapp-float" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" width="28" height="28" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <script src="js/index.js"></script>
 </body>
 </html>
